@@ -3,33 +3,32 @@
 @tailwind utilities;
 
 :root {
-  --color-primary: #2E5A44;
-  --color-complementary: #8FA99B;
-  --color-neutral: #F4F7F5;
+  --color-primary: 151 47% 26%; /* #2E5A44 Deep Forest Green */
+  --color-primary-hover: 151 47% 20%;
+  --color-accent: 145 20% 60%; /* #8FA99B Sage */
+  --color-bg: 138 33% 96%; /* #F4F7F5 Soft Mint / Cream */
+  --color-surface: 0 0% 100%;
+  --color-text: 150 20% 15%;
+  --color-muted: 150 10% 45%;
 }
 
 body {
-  background-color: var(--color-neutral);
-  color: #1A3326;
+  background-color: hsl(var(--color-bg));
+  color: hsl(var(--color-text));
   font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
   direction: rtl;
   text-align: right;
-  margin: 0;
-  padding: 0;
 }
 
-/* Custom scrollbars matching brand */
+/* Custom scrollbar */
 ::-webkit-scrollbar {
-  width: 6px;
-  height: 6px;
+  width: 8px;
+  height: 8px;
 }
 ::-webkit-scrollbar-track {
-  background: #F4F7F5;
+  background: #eef2ed;
 }
 ::-webkit-scrollbar-thumb {
-  background: #8FA99B;
-  border-radius: 3px;
-}
-::-webkit-scrollbar-thumb:hover {
-  background: #2E5A44;
+  background: #8fa99b;
+  border-radius: 4px;
 }
