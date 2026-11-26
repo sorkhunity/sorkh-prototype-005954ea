@@ -1,2 +1,8 @@
-# sorkh-prototype-005954ea
-۱. معرفی محصول: آزمون رنگ گلبرگ (گلستان بهار)، ابز — built with Sorkh.app
+# ۱. معرفی محصول: آزمون رنگ گلبرگ (گلستان بهار)، ابز
+
+Built with Sorkh.app Make.
+
+```
+npm install
+npm run dev
+```
